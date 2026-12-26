@@ -31,7 +31,7 @@ export function AuraControls() {
       // Reactivar
       try {
         await client.enableMic(true);
-        client.sendMessage({ label: "rtvi-ai", type: "aura-active" });
+        client.sendClientMessage({ label: "rtvi-ai", type: "aura-active" });
       } catch (e) {
         console.error("Error reactivando micrófono:", e);
       }
@@ -39,7 +39,7 @@ export function AuraControls() {
     } else {
       // Pausar — el bot responderá verbalmente antes de entrar en standby
       try {
-        client.sendMessage({ label: "rtvi-ai", type: "aura-standby" });
+        client.sendClientMessage({ label: "rtvi-ai", type: "aura-standby" });
         // Esperar 3 segundos para que el bot termine de decir "Quedo en espera"
         setTimeout(async () => {
           try { await client.enableMic(false); } catch {}
