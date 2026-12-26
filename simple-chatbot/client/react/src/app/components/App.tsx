@@ -6,6 +6,7 @@ import { useEffect } from "react";
 
 import { ConnectButton } from "@/components/pipecat/connect-button";
 import { UserAudioControl } from "@/components/pipecat/user-audio-control";
+import { AuraControls } from "./AuraControls";
 import {
   Alert,
   AlertAction,
@@ -72,6 +73,7 @@ export const App = ({
           <div /> /* Spacer */
         )}
         <div className="flex items-center gap-4">
+          <AuraControls />
           <UserAudioControl size="lg" />
           <ConnectButton
             size="lg"
