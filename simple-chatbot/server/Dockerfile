@@ -14,6 +14,4 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 
 # Copy the application code
 COPY ./assets assets
-# Select the bot implementation by uncommenting the appropriate line
-COPY ./bot-openai.py bot.py
-# COPY ./bot-gemini.py bot.py
+COPY ./bot-aura.py bot.py
