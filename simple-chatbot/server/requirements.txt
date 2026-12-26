@@ -1,0 +1,3 @@
+pipecat-ai[daily,deepgram,elevenlabs,google,openai,runner,silero,webrtc]>=1.19.0
+pipecatcloud>=1.2.0
+supabase>=2.0.0
