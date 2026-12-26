@@ -15,3 +15,5 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 # Copy the application code
 COPY ./assets assets
 COPY ./bot-aura.py bot.py
+
+CMD ["uv", "run", "bot.py"]
